@@ -59,8 +59,6 @@ Doğrulama sırasında alınan örnek ekran görüntüsü:
 ## Proje Yapısı
 
 ```text
-smart-parking-fuzzy/
-│
 ├── app.py
 ├── fuzzy_controller.py
 ├── simulation.py
@@ -79,4 +77,3 @@ smart-parking-fuzzy/
 | 230 cm | 165 cm | 6.5 m | Geniş alan ve rahat mesafelerle normal ilerleme |
 | 145 cm | 35 cm | 5.4 m | Yan mesafe düşük olduğu için dikkatli manevra |
 | 60 cm | 130 cm | 4.3 m | Arka mesafe sınırda ve alan dar; riskli karar |
-
